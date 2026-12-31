@@ -1,4 +1,4 @@
-# Jinyan Kuang — academic website: https://jinyan20.github.io/
+## Jinyan Kuang ## — academic website: https://jinyan20.github.io/
 
 <!-- A **single-page, static** HTML/CSS academic homepage for GitHub Pages. The layout is inspired by Janice Zhang's two-column profile, with compact research interests and a chronological publication list similar to Wenhan Lyu's site.
 
