@@ -1,6 +1,6 @@
-# Jinyan Kuang — simple academic homepage
+# Jinyan Kuang — academic website: https://jinyan20.github.io/
 
-A **single-page, static** HTML/CSS academic homepage for GitHub Pages. The layout is inspired by Janice Zhang's two-column profile, with compact research interests and a chronological publication list similar to Wenhan Lyu's site.
+<!-- A **single-page, static** HTML/CSS academic homepage for GitHub Pages. The layout is inspired by Janice Zhang's two-column profile, with compact research interests and a chronological publication list similar to Wenhan Lyu's site.
 
 ## Sections and navigation
 
@@ -31,4 +31,4 @@ Double-click `index.html` or run `python3 -m http.server 8000` from this folder 
 - `styles.css` — responsive layout and smooth scrolling
 - `assets/portrait-placeholder.svg` — replace with your own portrait
 - `assets/favicon.svg` — small tab icon
-- `.nojekyll` — optional GitHub Pages static-site marker
+- `.nojekyll` — optional GitHub Pages static-site marker -->
