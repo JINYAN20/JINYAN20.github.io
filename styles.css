@@ -75,7 +75,6 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
   .pub-details h3 { font-size: 14.5px; }
   .project p { font-size: 14px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* ==============================
    Publication tags
@@ -151,15 +150,66 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
   margin-right: 4px;
 }
 
+/* Contact links */
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--body);
+}
+
+/* Consistent icon size */
+.contact-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  max-width: 18px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.contact-links a:hover {
+  color: #2563eb;
+}
+
 /* Education & Teaching */
 
+#education {
+  container-type: inline-size;
+}
+
+.education-timelines {
+  display: grid;
+  gap: 26px;
+}
+
+@container (min-width: 600px) {
+  .education-timelines {
+    grid-template-columns: 11fr 9fr;
+  }
+}
+
+.education-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
 .education-item {
-  --axis: 156px;
+  --axis: 9px;
   --heading-height: 26px;
   position: relative;
-  display: grid;
-  grid-template-columns: var(--axis) minmax(0, 1fr);
-  column-gap: 22px;
+  padding-left: 31px;
 }
 
 .degree-phd, .teaching { --dot: #356ed1; }
@@ -170,13 +220,20 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
   padding-bottom: 26px;
 }
 
-.education-item:not(:last-child)::after {
+.education-item:not(:last-child)::after,
+.education-item:only-child::after {
   content: "";
   position: absolute;
   left: calc(var(--axis) - 1px);
   top: calc(var(--heading-height) / 2);
   height: 100%;
   border-left: 2px dashed #97b6ed;
+}
+
+/* A single entry has no next marker, so end beside its last line. */
+.education-item:only-child::after {
+  height: auto;
+  bottom: 11px;
 }
 
 .education-item::before {
@@ -200,14 +257,13 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
 }
 
 .edu-year {
-  grid-area: 1 / 1;
+  display: block;
   color: var(--muted);
-  font-size: 14px;
-  line-height: var(--heading-height);
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .education-item h3 {
-  grid-column: 2;
   margin: 0;
   font-size: 16px;
   line-height: var(--heading-height);
@@ -216,7 +272,6 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
 }
 
 .edu-details {
-  grid-column: 2;
   margin-top: 3px;
 }
 
@@ -231,15 +286,12 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
   font-size: 13px;
 }
 
-/* Mobile */
-@media (max-width: 680px) {
-  .education-item {
-    --axis: 9px;
-  }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-  .edu-year {
-    grid-area: auto / 2;
-    font-size: 12.5px;
-    line-height: 1.6;
+@media (max-width: 630px) {
+  .contact-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
