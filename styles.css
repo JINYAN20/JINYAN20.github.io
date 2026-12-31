@@ -76,3 +76,77 @@ footer { margin: 65px 0 30px; padding-top: 21px; font-size: 12px; border-top: 1p
   .project p { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ==============================
+   Publication tags
+   ============================== */
+
+.pub-details h3 .pub-tag,
+.pub-details h3 a .pub-tag {
+  color: #2563eb;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+
+/* ==============================
+   About - hobbies
+   ============================== */
+
+.spare-time {
+  color: #7b8794;
+  font-size: 13.5px;
+  margin-top: 16px;
+}
+
+.hobby-tag {
+  display: inline-block;
+  background: #f3f6fa;
+  color: #536579;
+  padding: 2px 9px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  white-space: nowrap;
+  margin: 0 3px;
+}
+
+
+/* ==============================
+   Sidebar - Recent News
+   ============================== */
+
+.sidebar-news {
+  margin-top: 32px;
+}
+
+.sidebar-news h3 {
+  color: var(--ink);
+  font-size: 15.5px;
+  font-weight: 650;
+  margin: 0 0 18px;
+}
+
+.news-item {
+  margin-bottom: 20px;
+}
+
+.news-date {
+  display: block;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.news-item p {
+  color: var(--body);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.news-icon {
+  display: inline-block;
+  font-size: 14px;
+  margin-right: 4px;
+}
